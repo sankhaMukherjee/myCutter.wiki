@@ -1,0 +1,15 @@
+Welcome to the myCutter wiki!
+
+This cookie cutter is designed for handling several different things that should be standard Python programming practice for a typical programmer. This ``cookeicutter`` is specifically designed with Data Scientists in mind. However, this cookie cutter is also meant to be useful for some other programmers who want to program their code in a meaningful way. Specific things that are included in this scaffolding framework are the following:
+
+- Logging
+- Automatic Documentation
+- Unit Testing
+- Modular Programming
+
+In addition to the basic functionality that some software engineers seek, this ``cookiecutter`` contains a few libraries that might be useful in general. Hence, these are added over a period of time. Libraries have been provided for the following:
+
+- database IO (Postgres)
+- parallel execution (Celery)
+
+There is always an ongoing challenge between generality and project focus. You will often find libraries within here that are not significantly useful for a particular project. However, this current structure is something that we at our company have found to be fairly useful. You are welcome to use it.
